@@ -1,1 +1,1 @@
-The ping process does not need any special configuration.
+The ping process plugin does not need any special configuration.

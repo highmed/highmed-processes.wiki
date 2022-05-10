@@ -1,4 +1,4 @@
-# Ping/Pong Process
+# Ping Process
 
 ## Process Version 0.6.0
 - [Process Description](Process-Ping-Description-v0.6.0)

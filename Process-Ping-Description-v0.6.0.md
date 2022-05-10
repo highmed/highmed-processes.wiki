@@ -2,7 +2,7 @@ The ping process plugin can be used for (periodic) connection testing between or
 
 ![Ping: Process Figure](figures/ping.png)
 
-The ping process in `v0.6.0` is composed of 3 different subprocesses:
+The ping process in is composed of 3 different subprocesses:
 
 ## Autostart Ping Process
 

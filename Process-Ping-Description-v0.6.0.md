@@ -1,4 +1,4 @@
-This repository contains a Ping Process to be used for connection testing between multiple organizations. The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the Data Sharing Framework (DSF) for deployment and execution of the process.
+The Ping Process Plugin can be used for (periodic) connection testing between multiple organizations in the Data Sharing Framework (DSF). The following figure shows a representation of the process.
 
 ![Ping: Process Figure](figures/ping.png)
 

@@ -11,6 +11,6 @@ The process can be deployed by dropping the [dsf-bpe-process-ping-0.6.0.jar](htt
 - Add the [dsf-bpe-process-ping-0.6.0.jar](https://github.com/highmed/highmed-processes/releases/download/v0.6.0/dsf-bpe-process-ping-0.6.0.jar) to the DSF BPE folder `/opt/bpe/process`. Make sure the jar is readable by the bpe user or group, for example by setting the permissions executing:  
     ```
     sudo chown root:bpe dsf-bpe-process-ping-0.6.0.jar
-    sudo chmod 644 dsf-bpe-process-ping-0.6.0.jar
+    sudo chmod 440 dsf-bpe-process-ping-0.6.0.jar
 
     ```

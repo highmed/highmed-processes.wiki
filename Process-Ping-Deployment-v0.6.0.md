@@ -1,4 +1,4 @@
-The release notes of the ping process plugin v0.6.0 can be found [here](https://github.com/highmed/highmed-processes/releases/tag/v0.6.0).
+The release notes of the ping process plugin can be found [here](https://github.com/highmed/highmed-processes/releases/tag/v0.6.0).
 
 
 ## Prerequisites

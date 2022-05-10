@@ -11,10 +11,10 @@ https://<dsf-fhir-base-url>/fhir/Task
 
 The individual parts of the command have the following meaning:
 
-* `task.xml` contains the Task resource from below
-* `ca-certificate.pem` contains the CA certificate chain issuing the client-certificate
+* `task.xml` contains the corresponding Task resource from below
+* `ca-certificate.pem` contains the CA certificate chain issuing your client-certificate
 * `client-certificate.pem` contains your client-certificate
-* `client-certificate_private-key.pem` contains the client-certificate private-key 
+* `client-certificate_private-key.pem` contains the private-key belonging to your client-certificate
 * `<dsf-fhir-base-url>` needs to be replaced with the base url of your DSF FHIR server
 
 ## Start Autostart Process

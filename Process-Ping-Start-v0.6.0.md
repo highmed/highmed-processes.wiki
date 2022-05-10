@@ -1,14 +1,7 @@
-This page lists Task resources that can be used to start the ping processes variants. The following placeholders need to be replaced:
-
-* `<REPLACE-WITH-DATE-TIME>`. e.g., `2022-05-01T15:00:00+02:00`
-* `<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>`, e.g., `ukhd.de`
-* `<REPLACE-WITH-UUID>`, e.g., `95decd83-eb93-410b-b0df-6046256edd7d`
-* `<REPLACE-WITH-BUSINESS-KEY-FROM-START-AUTOSTART>`, e.g., `95decd83-eb93-410b-b0df-6046256edd7d`
-
-To send the Task resource to the DSF FHIR server, the following cURL command could be used. where
+This page lists Task resources that can be used to start the ping process variants. To send the corresponding Task resources to the DSF FHIR server, the following cURL command could be used.  The individual parts of the command have the following meaning:
 
 * `task.xml` contains the Task resource from below
-* `ca-certificate.pem` contains the CA certificates from issuing the client-certificate
+* `ca-certificate.pem` contains the CA certificate chain issuing the client-certificate
 * `client-certificate.pem` contains your client-certificate
 * `client-certificate_private-key.pem` contains the client-certificate private-key 
 * `<dsf-fhir-base-url>` needs to be replaced with the base url of your DSF FHIR server
@@ -22,88 +15,54 @@ curl -H "Accept: application/xml+fhir" -H "Content-Type: application/fhir+xml" \
 https://<dsf-fhir-base-url>/fhir/Task
 ```
 
-## Start Ping Process
-```xml
-<Task xmlns="http://hl7.org/fhir">
-   <meta>
-      <profile value="http://highmed.org/fhir/StructureDefinition/task-start-ping|0.6.0"></profile>
-   </meta>
-   <instantiatesUri value="http://highmed.org/bpe/Process/ping/0.6.0"></instantiatesUri>
-   <status value="requested"></status>
-   <intent value="order"></intent>
-   <authoredOn value="<REPLACE-WITH-DATE-TIME>"></authoredOn>
-   <requester>
-      <type value="Organization"></type>
-      <identifier>
-         <system value="http://highmed.org/sid/organization-identifier"></system>
-         <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"></value>
-      </identifier>
-   </requester>
-   <restriction>
-      <recipient>
-         <type value="Organization"></type>
-         <identifier>
-            <system value="http://highmed.org/sid/organization-identifier"></system>
-            <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"></value>
-         </identifier>
-      </recipient>
-   </restriction>
-   <input>
-      <type>
-         <coding>
-            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message"></system>
-            <code value="message-name"></code>
-         </coding>
-      </type>
-      <valueString value="startPing"></valueString>
-   </input>
-</Task>
-```
-
 ## Start Autostart Process
 
 ```xml
 <Task xmlns="http://hl7.org/fhir">
    <meta>
-      <profile value="http://highmed.org/fhir/StructureDefinition/task-start-ping-autostart|0.6.0"></profile>
+      <profile value="http://highmed.org/fhir/StructureDefinition/task-start-ping-autostart|0.6.0" />
    </meta>
-   <instantiatesUri value="http://highmed.org/bpe/Process/pingAutostart/0.6.0"></instantiatesUri>
-   <status value="requested"></status>
-   <intent value="order"></intent>
-   <authoredOn value="<REPLACE-WITH-DATE-TIME>"></authoredOn>
+   <instantiatesUri value="http://highmed.org/bpe/Process/pingAutostart/0.6.0" />
+   <status value="requested" />
+   <intent value="order" />
+   <!-- Example: <authoredOn value="2022-05-01T15:00:00+02:00" /> -->
+   <authoredOn value="<REPLACE-WITH-DATE-TIME>" />
    <requester>
-      <type value="Organization"></type>
+      <type value="Organization" />
       <identifier>
-         <system value="http://highmed.org/sid/organization-identifier"></system>
-         <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"></value>
+         <system value="http://highmed.org/sid/organization-identifier" />
+         <!-- Example: <value value="ukhd.de" /> -->
+         <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>" />
       </identifier>
    </requester>
    <restriction>
       <recipient>
-         <type value="Organization"></type>
+         <type value="Organization" />
          <identifier>
-            <system value="http://highmed.org/sid/organization-identifier"></system>
-            <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"></value>
+            <system value="http://highmed.org/sid/organization-identifier" />
+            <!-- Example: <value value="ukhd.de" /> -->
+            <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>" />
          </identifier>
       </recipient>
    </restriction>
    <input>
       <type>
          <coding>
-            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message"></system>
-            <code value="message-name"></code>
+            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message" />
+            <code value="message-name" />
          </coding>
       </type>
-      <valueString value="startPingAutostart"></valueString>
+      <valueString value="startPingAutostart" />
    </input>
    <input>
       <type>
          <coding>
-            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message"></system>
-            <code value="business-key"></code>
+            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message" />
+            <code value="business-key" />
          </coding>
       </type>
-      <valueString value="<REPLACE-WITH-UUID>"></valueString>
+      <!-- Example: <valueString value="e3567a32-1c59-43c6-b0b5-977caf926a1b" /> -->
+      <valueString value="<REPLACE-WITH-UUID>" />
    </input>
 </Task>
 ```
@@ -113,45 +72,90 @@ https://<dsf-fhir-base-url>/fhir/Task
 ```xml
 <Task xmlns="http://hl7.org/fhir">
    <meta>
-      <profile value="http://highmed.org/fhir/StructureDefinition/task-stop-ping-autostart|0.6.0"></profile>
+      <profile value="http://highmed.org/fhir/StructureDefinition/task-stop-ping-autostart|0.6.0" />
    </meta>
-   <instantiatesUri value="http://highmed.org/bpe/Process/pingAutostart/0.6.0"></instantiatesUri>
-   <status value="requested"></status>
-   <intent value="order"></intent>
-   <authoredOn value="<REPLACE-WITH-DATE-TIME>"></authoredOn>
+   <instantiatesUri value="http://highmed.org/bpe/Process/pingAutostart/0.6.0" />
+   <status value="requested" />
+   <intent value="order" />
+   <!-- Example: <authoredOn value="2022-05-01T15:00:00+02:00" /> -->
+   <authoredOn value="<REPLACE-WITH-DATE-TIME>" />
    <requester>
-      <type value="Organization"></type>
+      <type value="Organization" />
       <identifier>
-         <system value="http://highmed.org/sid/organization-identifier"></system>
-         <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"></value>
+         <system value="http://highmed.org/sid/organization-identifier" />
+         <!-- Example: <value value="ukhd.de" /> -->
+         <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>" />
       </identifier>
    </requester>
    <restriction>
       <recipient>
-         <type value="Organization"></type>
+         <type value="Organization" />
          <identifier>
-            <system value="http://highmed.org/sid/organization-identifier"></system>
-            <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"></value>
+            <system value="http://highmed.org/sid/organization-identifier" />
+            <!-- Example: <value value="ukhd.de" /> -->
+            <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>" />
          </identifier>
       </recipient>
    </restriction>
    <input>
       <type>
          <coding>
-            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message"></system>
-            <code value="message-name"></code>
+            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message" />
+            <code value="message-name" />
          </coding>
       </type>
-      <valueString value="stopPingAutostart"></valueString>
+      <valueString value="stopPingAutostart" />
    </input>
    <input>
       <type>
          <coding>
-            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message"></system>
-            <code value="business-key"></code>
+            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message" />
+            <code value="business-key" />
          </coding>
       </type>
-      <valueString value="<REPLACE-WITH-BUSINESS-KEY-FROM-START-AUTOSTART>"></valueString>
+      <!-- Example: <valueString value="e3567a32-1c59-43c6-b0b5-977caf926a1b" /> -->
+      <valueString value="<REPLACE-WITH-BUSINESS-KEY-FROM-START-AUTOSTART>" />
+   </input>
+</Task>
+```
+
+## Start Ping Process
+```xml
+<Task xmlns="http://hl7.org/fhir">
+   <meta>
+      <profile value="http://highmed.org/fhir/StructureDefinition/task-start-ping|0.6.0" />
+   </meta>
+   <instantiatesUri value="http://highmed.org/bpe/Process/ping/0.6.0" />
+   <status value="requested" />
+   <intent value="order" />
+   <!-- Example: <authoredOn value="2022-05-01T15:00:00+02:00" /> -->
+   <authoredOn value="<REPLACE-WITH-DATE-TIME>" />
+   <requester>
+      <type value="Organization" />
+      <identifier>
+         <system value="http://highmed.org/sid/organization-identifier" />
+         <!-- Example: <value value="ukhd.de" /> -->
+         <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>" />
+      </identifier>
+   </requester>
+   <restriction>
+      <recipient>
+         <type value="Organization" />
+         <identifier>
+            <system value="http://highmed.org/sid/organization-identifier" />
+            <!-- Example: <value value="ukhd.de" /> -->
+            <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>" />
+         </identifier>
+      </recipient>
+   </restriction>
+   <input>
+      <type>
+         <coding>
+            <system value="http://highmed.org/fhir/CodeSystem/bpmn-message" />
+            <code value="message-name" />
+         </coding>
+      </type>
+      <valueString value="startPing" />
    </input>
 </Task>
 ```

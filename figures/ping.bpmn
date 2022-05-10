@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1bd6yss" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Modeler" exporterVersion="5.0.0">
+  <bpmn:message id="Message_13deqwn" name="startPingAutostart" />
+  <bpmn:message id="Message_1ws42uv" name="stopPingAutostart" />
+  <bpmn:collaboration id="Collaboration_1q13855">
+    <bpmn:participant id="Participant_13epr2m" name="autostart ping" processRef="highmedorg_pingAutostart" />
+    <bpmn:participant id="Participant_1d0bk3z" name="ping" processRef="Process_03idz4t" />
+    <bpmn:participant id="Participant_1akcs82" name="pong" processRef="Process_0965gza" />
+    <bpmn:messageFlow id="Flow_19c737i" sourceRef="startPing" targetRef="StartEvent_1" />
+    <bpmn:messageFlow id="Flow_0qnjbtr" sourceRef="sendPing" targetRef="Event_0z8rxny" />
+    <bpmn:messageFlow id="Flow_1i882or" sourceRef="EndEvent_1ivxrjg" targetRef="receivePong" />
+  </bpmn:collaboration>
+  <bpmn:process id="highmedorg_pingAutostart" isExecutable="true" camunda:versionTag="#{version}">
+    <bpmn:endEvent id="Event_1ukqals">
+      <bpmn:incoming>Flow_0stek1z</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:exclusiveGateway id="Gateway_1xqxerc">
+      <bpmn:incoming>Flow_05mfu8d</bpmn:incoming>
+      <bpmn:incoming>Flow_1ltiore</bpmn:incoming>
+      <bpmn:outgoing>Flow_0g1txh0</bpmn:outgoing>
+      <bpmn:outgoing>Flow_0jy9ipp</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:startEvent id="AutostartPingStartMessageStartEvent" name="start ping autostart">
+      <bpmn:outgoing>Flow_09o8bb5</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_1ot9xdv" messageRef="Message_13deqwn" />
+    </bpmn:startEvent>
+    <bpmn:parallelGateway id="Gateway_00tj0cp">
+      <bpmn:incoming>Flow_1bbw6lm</bpmn:incoming>
+      <bpmn:outgoing>Flow_05mfu8d</bpmn:outgoing>
+      <bpmn:outgoing>Flow_06toths</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:intermediateCatchEvent id="Event_0eqigaq" name="wait">
+      <bpmn:incoming>Flow_1asxc2j</bpmn:incoming>
+      <bpmn:outgoing>Flow_1ltiore</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="TimerEventDefinition_0f3gxu4">
+        <bpmn:timeDuration xsi:type="bpmn:tFormalExpression">${timerInterval}</bpmn:timeDuration>
+      </bpmn:timerEventDefinition>
+    </bpmn:intermediateCatchEvent>
+    <bpmn:parallelGateway id="Gateway_0oa1bkj">
+      <bpmn:incoming>Flow_0y9pdwn</bpmn:incoming>
+      <bpmn:incoming>Flow_13osd7u</bpmn:incoming>
+      <bpmn:outgoing>Flow_0stek1z</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:exclusiveGateway id="Gateway_0sx5e0s">
+      <bpmn:incoming>Flow_1yj8623</bpmn:incoming>
+      <bpmn:outgoing>Flow_1asxc2j</bpmn:outgoing>
+      <bpmn:outgoing>Flow_1h835ja</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="startTimer" name="start timer" camunda:class="org.highmed.dsf.bpe.service.StartTimer">
+      <bpmn:incoming>Flow_09o8bb5</bpmn:incoming>
+      <bpmn:outgoing>Flow_1bbw6lm</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="Gateway_129hw90">
+      <bpmn:incoming>Flow_1h835ja</bpmn:incoming>
+      <bpmn:incoming>Flow_0g1txh0</bpmn:incoming>
+      <bpmn:outgoing>Flow_13osd7u</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:intermediateThrowEvent id="startPing" name="start ping">
+      <bpmn:extensionElements>
+        <camunda:inputOutput>
+          <camunda:inputParameter name="profile">http://highmed.org/fhir/StructureDefinition/task-start-ping|#{version}</camunda:inputParameter>
+          <camunda:inputParameter name="messageName">startPing</camunda:inputParameter>
+          <camunda:inputParameter name="instantiatesUri">http://highmed.org/bpe/Process/ping/#{version}</camunda:inputParameter>
+        </camunda:inputOutput>
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_0jy9ipp</bpmn:incoming>
+      <bpmn:outgoing>Flow_1yj8623</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_1gjl6d4" camunda:class="org.highmed.dsf.bpe.message.SendStartPing" />
+    </bpmn:intermediateThrowEvent>
+    <bpmn:subProcess id="StopSubProcess">
+      <bpmn:incoming>Flow_06toths</bpmn:incoming>
+      <bpmn:outgoing>Flow_0y9pdwn</bpmn:outgoing>
+      <bpmn:startEvent id="Event_02xmnq6">
+        <bpmn:outgoing>Flow_1x5v76c</bpmn:outgoing>
+      </bpmn:startEvent>
+      <bpmn:serviceTask id="StopTimer" name="stop timer" camunda:class="org.highmed.dsf.bpe.service.StopTimer">
+        <bpmn:incoming>Flow_0m0cias</bpmn:incoming>
+        <bpmn:outgoing>Flow_1vxlaau</bpmn:outgoing>
+      </bpmn:serviceTask>
+      <bpmn:intermediateCatchEvent id="AutostartPingStopMessageStartEvent" name="stop ping autostart">
+        <bpmn:incoming>Flow_1x5v76c</bpmn:incoming>
+        <bpmn:outgoing>Flow_0m0cias</bpmn:outgoing>
+        <bpmn:messageEventDefinition id="MessageEventDefinition_1d7e8jd" messageRef="Message_1ws42uv" />
+      </bpmn:intermediateCatchEvent>
+      <bpmn:sequenceFlow id="Flow_0m0cias" sourceRef="AutostartPingStopMessageStartEvent" targetRef="StopTimer" />
+      <bpmn:sequenceFlow id="Flow_1x5v76c" sourceRef="Event_02xmnq6" targetRef="AutostartPingStopMessageStartEvent" />
+      <bpmn:endEvent id="Event_1ckek3z">
+        <bpmn:incoming>Flow_1vxlaau</bpmn:incoming>
+      </bpmn:endEvent>
+      <bpmn:sequenceFlow id="Flow_1vxlaau" sourceRef="StopTimer" targetRef="Event_1ckek3z" />
+    </bpmn:subProcess>
+    <bpmn:sequenceFlow id="Flow_1yj8623" sourceRef="startPing" targetRef="Gateway_0sx5e0s" />
+    <bpmn:sequenceFlow id="Flow_13osd7u" sourceRef="Gateway_129hw90" targetRef="Gateway_0oa1bkj" />
+    <bpmn:sequenceFlow id="Flow_1bbw6lm" sourceRef="startTimer" targetRef="Gateway_00tj0cp" />
+    <bpmn:sequenceFlow id="Flow_0jy9ipp" sourceRef="Gateway_1xqxerc" targetRef="startPing">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">${!stopTimer}</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_0y9pdwn" sourceRef="StopSubProcess" targetRef="Gateway_0oa1bkj" />
+    <bpmn:sequenceFlow id="Flow_06toths" sourceRef="Gateway_00tj0cp" targetRef="StopSubProcess" />
+    <bpmn:sequenceFlow id="Flow_1h835ja" name="stop timer set" sourceRef="Gateway_0sx5e0s" targetRef="Gateway_129hw90">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">${stopTimer}</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_1asxc2j" sourceRef="Gateway_0sx5e0s" targetRef="Event_0eqigaq">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">${!stopTimer}</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_0g1txh0" name="stop timer set" sourceRef="Gateway_1xqxerc" targetRef="Gateway_129hw90">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">${stopTimer}</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="Flow_05mfu8d" sourceRef="Gateway_00tj0cp" targetRef="Gateway_1xqxerc" />
+    <bpmn:sequenceFlow id="Flow_1ltiore" sourceRef="Event_0eqigaq" targetRef="Gateway_1xqxerc" />
+    <bpmn:sequenceFlow id="Flow_09o8bb5" sourceRef="AutostartPingStartMessageStartEvent" targetRef="startTimer" />
+    <bpmn:sequenceFlow id="Flow_0stek1z" sourceRef="Gateway_0oa1bkj" targetRef="Event_1ukqals" />
+  </bpmn:process>
+  <bpmn:process id="Process_03idz4t" isExecutable="false">
+    <bpmn:serviceTask id="selectTargets" name="selectTargets" camunda:class="org.highmed.dsf.bpe.service.SelectPingTargets">
+      <bpmn:incoming>SequenceFlow_0k1j79c</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_05ia6lz</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sendTask id="sendPing" name="sendPing" camunda:class="org.highmed.dsf.bpe.message.SendPing">
+      <bpmn:extensionElements>
+        <camunda:inputOutput>
+          <camunda:inputParameter name="instantiatesUri">http://highmed.org/bpe/Process/pong/#{version}</camunda:inputParameter>
+          <camunda:inputParameter name="messageName">ping</camunda:inputParameter>
+          <camunda:inputParameter name="profile">http://highmed.org/fhir/StructureDefinition/task-ping|#{version}</camunda:inputParameter>
+        </camunda:inputOutput>
+      </bpmn:extensionElements>
+      <bpmn:incoming>SequenceFlow_05ia6lz</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_1vng5zz</bpmn:outgoing>
+      <bpmn:multiInstanceLoopCharacteristics camunda:collection="${targets.entries}" camunda:elementVariable="target" />
+    </bpmn:sendTask>
+    <bpmn:startEvent id="StartEvent_1" name="start ping">
+      <bpmn:outgoing>SequenceFlow_0k1j79c</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_17xqng9" messageRef="Message_1pklz6t" />
+    </bpmn:startEvent>
+    <bpmn:endEvent id="EndEvent_1rdxonv">
+      <bpmn:incoming>Flow_0d1hhpd</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="logNoResponse" name="logNoResponse" camunda:class="org.highmed.dsf.bpe.service.LogNoResponse">
+      <bpmn:incoming>SequenceFlow_10d3jfk</bpmn:incoming>
+      <bpmn:incoming>Flow_1mpgmm5</bpmn:incoming>
+      <bpmn:outgoing>Flow_0d1hhpd</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:subProcess id="SubProcess_0szmntn">
+      <bpmn:incoming>SequenceFlow_1vng5zz</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_10d3jfk</bpmn:outgoing>
+      <bpmn:multiInstanceLoopCharacteristics camunda:collection="${targets.entries}" camunda:elementVariable="target" />
+      <bpmn:startEvent id="StartEvent_18et3pb">
+        <bpmn:outgoing>SequenceFlow_1jv4kfm</bpmn:outgoing>
+      </bpmn:startEvent>
+      <bpmn:endEvent id="EndEvent_1yf8pjt">
+        <bpmn:incoming>Flow_0brn8vt</bpmn:incoming>
+      </bpmn:endEvent>
+      <bpmn:receiveTask id="receivePong" name="receivePong" messageRef="Message_10o3b8y">
+        <bpmn:extensionElements>
+          <camunda:inputOutput>
+            <camunda:inputParameter name="correlationKey">${target.correlationKey}</camunda:inputParameter>
+          </camunda:inputOutput>
+        </bpmn:extensionElements>
+        <bpmn:incoming>SequenceFlow_1jv4kfm</bpmn:incoming>
+        <bpmn:outgoing>SequenceFlow_0r89tc0</bpmn:outgoing>
+      </bpmn:receiveTask>
+      <bpmn:serviceTask id="logPong" name="logPong" camunda:class="org.highmed.dsf.bpe.service.LogPong">
+        <bpmn:incoming>SequenceFlow_0r89tc0</bpmn:incoming>
+        <bpmn:outgoing>Flow_0brn8vt</bpmn:outgoing>
+      </bpmn:serviceTask>
+      <bpmn:sequenceFlow id="Flow_0brn8vt" sourceRef="logPong" targetRef="EndEvent_1yf8pjt" />
+      <bpmn:sequenceFlow id="SequenceFlow_0r89tc0" sourceRef="receivePong" targetRef="logPong" />
+      <bpmn:sequenceFlow id="SequenceFlow_1jv4kfm" sourceRef="StartEvent_18et3pb" targetRef="receivePong" />
+    </bpmn:subProcess>
+    <bpmn:boundaryEvent id="BoundaryEvent_0s1l6j2" attachedToRef="SubProcess_0szmntn">
+      <bpmn:outgoing>Flow_1mpgmm5</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="TimerEventDefinition_1ahah4y">
+        <bpmn:timeDuration xsi:type="bpmn:tFormalExpression">PT5M</bpmn:timeDuration>
+      </bpmn:timerEventDefinition>
+    </bpmn:boundaryEvent>
+    <bpmn:sequenceFlow id="SequenceFlow_0k1j79c" sourceRef="StartEvent_1" targetRef="selectTargets" />
+    <bpmn:sequenceFlow id="SequenceFlow_05ia6lz" sourceRef="selectTargets" targetRef="sendPing" />
+    <bpmn:sequenceFlow id="SequenceFlow_1vng5zz" sourceRef="sendPing" targetRef="SubProcess_0szmntn" />
+    <bpmn:sequenceFlow id="SequenceFlow_10d3jfk" sourceRef="SubProcess_0szmntn" targetRef="logNoResponse" />
+    <bpmn:sequenceFlow id="Flow_0d1hhpd" sourceRef="logNoResponse" targetRef="EndEvent_1rdxonv" />
+    <bpmn:sequenceFlow id="Flow_1mpgmm5" sourceRef="BoundaryEvent_0s1l6j2" targetRef="logNoResponse" />
+  </bpmn:process>
+  <bpmn:message id="Message_1pklz6t" name="startPing" />
+  <bpmn:message id="Message_10o3b8y" name="pong" />
+  <bpmn:process id="Process_0965gza" isExecutable="false">
+    <bpmn:startEvent id="Event_0z8rxny" name="start pong">
+      <bpmn:outgoing>SequenceFlow_07w11cw</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_1p39yc6" messageRef="Message_0u91abp" />
+    </bpmn:startEvent>
+    <bpmn:endEvent id="EndEvent_1ivxrjg" name="send pong">
+      <bpmn:extensionElements>
+        <camunda:inputOutput>
+          <camunda:inputParameter name="instantiatesUri">http://highmed.org/bpe/Process/ping/#{version}</camunda:inputParameter>
+          <camunda:inputParameter name="messageName">pong</camunda:inputParameter>
+          <camunda:inputParameter name="profile">http://highmed.org/fhir/StructureDefinition/task-pong|#{version}</camunda:inputParameter>
+        </camunda:inputOutput>
+      </bpmn:extensionElements>
+      <bpmn:incoming>SequenceFlow_1ism9wt</bpmn:incoming>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_0bvba7n" messageRef="Message_1h0kvyq" camunda:class="org.highmed.dsf.bpe.message.SendPong" />
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="logPing" name="logPing" camunda:class="org.highmed.dsf.bpe.service.LogPing">
+      <bpmn:incoming>SequenceFlow_07w11cw</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_09i9zb8</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="selectTarget" name="selectTarget" camunda:class="org.highmed.dsf.bpe.service.SelectPongTarget">
+      <bpmn:incoming>SequenceFlow_09i9zb8</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_1ism9wt</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="Event_05zzvx3">
+      <bpmn:incoming>Flow_0yr2pmf</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:boundaryEvent id="Event_1u9ooa5" name="target not allowed" attachedToRef="selectTarget">
+      <bpmn:outgoing>Flow_0yr2pmf</bpmn:outgoing>
+      <bpmn:errorEventDefinition id="ErrorEventDefinition_0ty7e1r" errorRef="Error_1ws8hcv" />
+    </bpmn:boundaryEvent>
+    <bpmn:sequenceFlow id="SequenceFlow_07w11cw" sourceRef="Event_0z8rxny" targetRef="logPing" />
+    <bpmn:sequenceFlow id="SequenceFlow_1ism9wt" sourceRef="selectTarget" targetRef="EndEvent_1ivxrjg" />
+    <bpmn:sequenceFlow id="SequenceFlow_09i9zb8" sourceRef="logPing" targetRef="selectTarget" />
+    <bpmn:sequenceFlow id="Flow_0yr2pmf" sourceRef="Event_1u9ooa5" targetRef="Event_05zzvx3" />
+  </bpmn:process>
+  <bpmn:message id="Message_0u91abp" name="ping" />
+  <bpmn:message id="Message_1h0kvyq" name="pong" />
+  <bpmn:error id="Error_1ws8hcv" name="target_not_allowed" errorCode="target_not_allowed" />
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_1q13855">
+      <bpmndi:BPMNShape id="Participant_13epr2m_di" bpmnElement="Participant_13epr2m" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="1420" height="420" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1yj8623_di" bpmnElement="Flow_1yj8623">
+        <di:waypoint x="718" y="357" />
+        <di:waypoint x="775" y="357" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_13osd7u_di" bpmnElement="Flow_13osd7u">
+        <di:waypoint x="965" y="357" />
+        <di:waypoint x="1035" y="357" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1bbw6lm_di" bpmnElement="Flow_1bbw6lm">
+        <di:waypoint x="410" y="357" />
+        <di:waypoint x="465" y="357" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0jy9ipp_di" bpmnElement="Flow_0jy9ipp">
+        <di:waypoint x="625" y="357" />
+        <di:waypoint x="682" y="357" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0y9pdwn_di" bpmnElement="Flow_0y9pdwn">
+        <di:waypoint x="871" y="188" />
+        <di:waypoint x="1060" y="188" />
+        <di:waypoint x="1060" y="332" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_06toths_di" bpmnElement="Flow_06toths">
+        <di:waypoint x="490" y="332" />
+        <di:waypoint x="490" y="248" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1h835ja_di" bpmnElement="Flow_1h835ja">
+        <di:waypoint x="825" y="357" />
+        <di:waypoint x="915" y="357" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="827" y="336" width="67" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1asxc2j_di" bpmnElement="Flow_1asxc2j">
+        <di:waypoint x="800" y="382" />
+        <di:waypoint x="800" y="422" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0g1txh0_di" bpmnElement="Flow_0g1txh0">
+        <di:waypoint x="600" y="332" />
+        <di:waypoint x="600" y="300" />
+        <di:waypoint x="940" y="300" />
+        <di:waypoint x="940" y="332" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="603" y="282" width="67" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_05mfu8d_di" bpmnElement="Flow_05mfu8d">
+        <di:waypoint x="515" y="357" />
+        <di:waypoint x="575" y="357" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1ltiore_di" bpmnElement="Flow_1ltiore">
+        <di:waypoint x="782" y="440" />
+        <di:waypoint x="600" y="440" />
+        <di:waypoint x="600" y="382" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_09o8bb5_di" bpmnElement="Flow_09o8bb5">
+        <di:waypoint x="248" y="357" />
+        <di:waypoint x="310" y="357" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0stek1z_di" bpmnElement="Flow_0stek1z">
+        <di:waypoint x="1085" y="357" />
+        <di:waypoint x="1172" y="357" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Event_1ukqals_di" bpmnElement="Event_1ukqals">
+        <dc:Bounds x="1172" y="339" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_1xqxerc_di" bpmnElement="Gateway_1xqxerc" isMarkerVisible="true">
+        <dc:Bounds x="575" y="332" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0g2pqnk_di" bpmnElement="AutostartPingStartMessageStartEvent">
+        <dc:Bounds x="212" y="339" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="211" y="382" width="46" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_00tj0cp_di" bpmnElement="Gateway_00tj0cp">
+        <dc:Bounds x="465" y="332" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0eqigaq_di" bpmnElement="Event_0eqigaq">
+        <dc:Bounds x="782" y="422" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="790" y="461" width="20" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_0oa1bkj_di" bpmnElement="Gateway_0oa1bkj">
+        <dc:Bounds x="1035" y="332" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_0sx5e0s_di" bpmnElement="Gateway_0sx5e0s" isMarkerVisible="true">
+        <dc:Bounds x="775" y="332" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_0laouxt_di" bpmnElement="startTimer">
+        <dc:Bounds x="310" y="317" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_129hw90_di" bpmnElement="Gateway_129hw90" isMarkerVisible="true">
+        <dc:Bounds x="915" y="332" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0dsz1xu_di" bpmnElement="startPing">
+        <dc:Bounds x="682" y="339" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="677" y="320" width="46" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1kspnah_di" bpmnElement="StopSubProcess" isExpanded="true">
+        <dc:Bounds x="443" y="128" width="428" height="120" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1vxlaau_di" bpmnElement="Flow_1vxlaau">
+        <di:waypoint x="763" y="188" />
+        <di:waypoint x="815" y="188" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1x5v76c_di" bpmnElement="Flow_1x5v76c">
+        <di:waypoint x="509" y="188" />
+        <di:waypoint x="575" y="188" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0m0cias_di" bpmnElement="Flow_0m0cias">
+        <di:waypoint x="611" y="188" />
+        <di:waypoint x="663" y="188" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Event_02xmnq6_di" bpmnElement="Event_02xmnq6">
+        <dc:Bounds x="473" y="170" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1cin90r_di" bpmnElement="StopTimer">
+        <dc:Bounds x="663" y="148" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1maglns_di" bpmnElement="AutostartPingStopMessageStartEvent">
+        <dc:Bounds x="575" y="170" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="573" y="213" width="45" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1ckek3z_di" bpmnElement="Event_1ckek3z">
+        <dc:Bounds x="815" y="170" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Participant_1d0bk3z_di" bpmnElement="Participant_1d0bk3z" isHorizontal="true">
+        <dc:Bounds x="160" y="570" width="1420" height="190" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="SequenceFlow_0k1j79c_di" bpmnElement="SequenceFlow_0k1j79c">
+        <di:waypoint x="248" y="660" />
+        <di:waypoint x="320" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_05ia6lz_di" bpmnElement="SequenceFlow_05ia6lz">
+        <di:waypoint x="420" y="660" />
+        <di:waypoint x="480" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_1vng5zz_di" bpmnElement="SequenceFlow_1vng5zz">
+        <di:waypoint x="580" y="660" />
+        <di:waypoint x="783" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_10d3jfk_di" bpmnElement="SequenceFlow_10d3jfk">
+        <di:waypoint x="1277" y="660" />
+        <di:waypoint x="1357" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0d1hhpd_di" bpmnElement="Flow_0d1hhpd">
+        <di:waypoint x="1457" y="660" />
+        <di:waypoint x="1509" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1mpgmm5_di" bpmnElement="Flow_1mpgmm5">
+        <di:waypoint x="1295" y="720" />
+        <di:waypoint x="1407" y="720" />
+        <di:waypoint x="1407" y="700" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="ServiceTask_1cxtndb_di" bpmnElement="selectTargets">
+        <dc:Bounds x="320" y="620" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="SendTask_01t32b2_di" bpmnElement="sendPing">
+        <dc:Bounds x="480" y="620" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="StartEvent_1dlqln5_di" bpmnElement="StartEvent_1">
+        <dc:Bounds x="212" y="642" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="207" y="685" width="46" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_1rdxonv_di" bpmnElement="EndEvent_1rdxonv">
+        <dc:Bounds x="1509" y="642" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_0byox2n_di" bpmnElement="logNoResponse">
+        <dc:Bounds x="1357" y="620" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="SubProcess_0szmntn_di" bpmnElement="SubProcess_0szmntn" isExpanded="true">
+        <dc:Bounds x="783" y="600" width="494" height="120" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_0brn8vt_di" bpmnElement="Flow_0brn8vt">
+        <di:waypoint x="1157" y="660" />
+        <di:waypoint x="1209" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_0r89tc0_di" bpmnElement="SequenceFlow_0r89tc0">
+        <di:waypoint x="985" y="660" />
+        <di:waypoint x="1057" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_1jv4kfm_di" bpmnElement="SequenceFlow_1jv4kfm">
+        <di:waypoint x="839" y="660" />
+        <di:waypoint x="885" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="StartEvent_18et3pb_di" bpmnElement="StartEvent_18et3pb">
+        <dc:Bounds x="803" y="642" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_1yf8pjt_di" bpmnElement="EndEvent_1yf8pjt">
+        <dc:Bounds x="1209" y="642" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="ReceiveTask_1n4t6gv_di" bpmnElement="receivePong">
+        <dc:Bounds x="885" y="620" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_1m8zy1k_di" bpmnElement="logPong">
+        <dc:Bounds x="1057" y="620" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="BoundaryEvent_0nix4ox_di" bpmnElement="BoundaryEvent_0s1l6j2">
+        <dc:Bounds x="1259" y="702" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Participant_1akcs82_di" bpmnElement="Participant_1akcs82" isHorizontal="true">
+        <dc:Bounds x="160" y="830" width="1420" height="220" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="SequenceFlow_07w11cw_di" bpmnElement="SequenceFlow_07w11cw">
+        <di:waypoint x="549" y="910" />
+        <di:waypoint x="602" y="910" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_1ism9wt_di" bpmnElement="SequenceFlow_1ism9wt">
+        <di:waypoint x="868" y="910" />
+        <di:waypoint x="920" y="910" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="SequenceFlow_09i9zb8_di" bpmnElement="SequenceFlow_09i9zb8">
+        <di:waypoint x="702" y="910" />
+        <di:waypoint x="768" y="910" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0yr2pmf_di" bpmnElement="Flow_0yr2pmf">
+        <di:waypoint x="868" y="968" />
+        <di:waypoint x="868" y="1000" />
+        <di:waypoint x="920" y="1000" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="StartEvent_1qh431z_di" bpmnElement="Event_0z8rxny">
+        <dc:Bounds x="513" y="892" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="507" y="935" width="49" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_108jj6g_di" bpmnElement="EndEvent_1ivxrjg">
+        <dc:Bounds x="920" y="892" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="912" y="935" width="52" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="ServiceTask_1uea92o_di" bpmnElement="logPing">
+        <dc:Bounds x="602" y="870" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="ServiceTask_0ko681m_di" bpmnElement="selectTarget">
+        <dc:Bounds x="768" y="870" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_05zzvx3_di" bpmnElement="Event_05zzvx3">
+        <dc:Bounds x="920" y="982" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_143ftxn_di" bpmnElement="Event_1u9ooa5">
+        <dc:Bounds x="850" y="932" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="894" y="1023" width="87" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_19c737i_di" bpmnElement="Flow_19c737i">
+        <di:waypoint x="700" y="375" />
+        <di:waypoint x="700" y="540" />
+        <di:waypoint x="230" y="540" />
+        <di:waypoint x="230" y="642" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0qnjbtr_di" bpmnElement="Flow_0qnjbtr">
+        <di:waypoint x="531" y="700" />
+        <di:waypoint x="531" y="892" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1i882or_di" bpmnElement="Flow_1i882or">
+        <di:waypoint x="938" y="892" />
+        <di:waypoint x="938" y="700" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

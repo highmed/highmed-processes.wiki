@@ -1,23 +1,32 @@
-The Ping Process Plugin can be used for (periodic) connection testing between multiple organizations in the Data Sharing Framework (DSF). The following figure shows a representation of the process.
+The ping process plugin can be used for (periodic) connection testing between organizations that are part of your DSF allow list. The following figure shows a representation of the process.
 
 ![Ping: Process Figure](figures/ping.png)
 
-The Ping Process in `v0.6.0` is composed of 3 different subprocesses:
+The ping process in `v0.6.0` is composed of 3 different subprocesses:
 
 ## Autostart Ping Process
 
-The **autostart ping process** is used ... This subprocess performs the following steps:
+The **autostart ping process** is used to execute connection tests in a predefined interval. This subprocess performs the following steps:
 
-- TODO
+- Start a timer with a predefined interval (default 24 h)
+- Start the ping process once per interval
+- Stop the timer after the current interval completes
 
 ## Ping Process
 
-The **ping process** is used ... This subprocess performs the following steps:
+The **ping process** is used to check outgoing and incoming connections to organizations in your allow-list. This subprocess performs the following steps:
 
-- TODO
+- Select organizations in your allow list that should receive a ping message
+- Send ping message to selected organizations
+- Receive pong message from selected organizations
+- Log status of ping/pong messages
+- Log errors if any occur
 
 ## Pong Process
 
-The **pong process** is used ... This subprocess performs the following steps:
+The **pong process** is used to send a response during the connection test to the requesting organization. This subprocess performs the following steps:
 
-- TODO
+- Receive ping message from requesting organizations
+- Send pong message to requesting organizations
+- Log status of ping/pong message
+- Log errors if any occur

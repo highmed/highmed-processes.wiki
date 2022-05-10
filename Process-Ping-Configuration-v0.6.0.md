@@ -1,1 +1,1 @@
-TODO
+The ping process does not need any special configuration.

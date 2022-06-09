@@ -14,3 +14,4 @@ The release notes of the ping process plugin can be found [here](https://github.
     sudo chown root:bpe dsf-bpe-process-ping-0.6.0.jar
     sudo chmod 440 dsf-bpe-process-ping-0.6.0.jar
     ```
+- Restart the DSF BPE to deploy the process plugin.

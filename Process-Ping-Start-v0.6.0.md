@@ -1,11 +1,11 @@
 This page lists Task resources that can be used to start the ping process variants. To send the corresponding Task resources to the DSF FHIR server, the following cURL command could be used:
 
 ```shell
-curl -H "Accept: application/fhir+xml" -H "Content-Type: application/fhir+xml" \
--d @task.xml \
---ssl-no-revoke --cacert ca-certificate.pem \
+curl 
 --cert client-certificate.pem \
 --key client-certificate_private-key.pem \
+-H "Accept: application/fhir+xml" -H "Content-Type: application/fhir+xml" \
+-d @task.xml \
 https://<dsf-fhir-base-url>/fhir/Task
 ```
 
@@ -14,7 +14,6 @@ https://<dsf-fhir-base-url>/fhir/Task
 The individual parts of the command have the following meaning:
 
 * `task.xml` contains the corresponding Task resource from below
-* `ca-certificate.pem` contains the CA certificate chain issuing your client-certificate
 * `client-certificate.pem` contains your client-certificate
 * `client-certificate_private-key.pem` contains the private-key belonging to your client-certificate
 * `<dsf-fhir-base-url>` needs to be replaced with the base url of your DSF FHIR server

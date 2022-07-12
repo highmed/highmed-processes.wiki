@@ -8,7 +8,6 @@ curl
 -d @task.xml \
 https://<dsf-fhir-base-url>/fhir/Task
 ```
-
 *Notice: On Windows you need to remove the `\` multi-line command seperators.*
 
 The individual parts of the command have the following meaning:

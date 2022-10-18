@@ -13,7 +13,7 @@ With the feasibility process plugin patient counts can be performed across organ
 * C.M. Heidt, H. Hund, C. Fegeler, _A Federated Record Linkage Algorithm for Secure Medical Data Sharing_, Stud Health Technol Inform, 278 (2021) 142-149, [doi:10.3233/SHTI210062](https://ebooks.iospress.nl/doi/10.3233/SHTI210062)
 
 ## Feasibility MPC
-Our feasibility MPC process plugin can be used to calculate patient counts across multple organizations based on a multi party computation algorithm and without the need of a central coordinating or summarizing organization. For additional information see our paper:
+Our feasibility MPC process plugin can be used to calculate patient counts across multiple organizations based on a multi party computation algorithm and without the need of a central coordinating or summarizing organization. For additional information see our paper:
 * R. Wettstein, T. Kussel, H. Hund, C. Fegeler, M. Dugas, K. Hamacher, _Secure Multi-Party Computation Based Distributed Feasibility Queries – A HiGHmed Use Case_, Stud Health Technol Inform, 296 (2022) 41-49, [doi:10.3233/SHTI220802](https://ebooks.iospress.nl/doi/10.3233/SHTI220802)
 
 ## Local Service

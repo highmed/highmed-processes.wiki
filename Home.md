@@ -1,5 +1,5 @@
 # HiGHmed Process Plugins
-This repository contains multiple [Data Sharing Framework (DSF)](https://github.com/highmed/highmed-dsf) process plugin used within the [HiGHmed consortium](https://www.highmed.org) and other organizations. For a overview on the DSF see our paper:
+This repository contains multiple [Data Sharing Framework (DSF)](https://github.com/highmed/highmed-dsf) process plugin used within the [HiGHmed consortium](https://www.highmed.org) and other organizations. For an overview on the DSF see our paper:
 * H. Hund, R. Wettstein, C.M. Heidt, C. Fegeler, _Executing Distributed Healthcare and Research Processes – The HiGHmed Data Sharing Framework_, Stud Health Technol Inform, 278 (2021) 126-133, [doi:10.3233/SHTI210060](https://ebooks.iospress.nl/doi/10.3233/SHTI210060)
 
 ## Data Sharing

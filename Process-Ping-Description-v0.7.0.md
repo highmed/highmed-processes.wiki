@@ -1,9 +1,9 @@
 The ping process plugin can be used for (periodic) connection testing between organizations that are part of your DSF allow list. The following figure shows a representation of the process.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/highmed/highmed-processes//wiki/resources/ping_pong_v0.7.0_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/highmed/highmed-processes//wiki/resources/ping_pong_v0.7.0_light.svg">
-  <img alt="BPMN collaboration diagram of the Ping/Pong Processes: Ping-Autostart, Ping and Pong" src="https://github.com/highmed/highmed-processes/wiki/resources/ping_pong_v0.7.0_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/highmed/highmed-processes//wiki/figures/ping_pong_v0.7.0_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/highmed/highmed-processes//wiki/figures/ping_pong_v0.7.0_light.svg">
+  <img alt="BPMN collaboration diagram of the Ping/Pong Processes: Ping-Autostart, Ping and Pong" src="https://github.com/highmed/highmed-processes/wiki/figures/ping_pong_v0.7.0_light.svg">
 </picture>
 
 The ping process in is composed of 3 different subprocesses:

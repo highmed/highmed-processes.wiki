@@ -1,0 +1,3660 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="1262"
+   height="822"
+   viewBox="154 74 1262 822"
+   version="1.1"
+   id="svg1169"
+   sodipodi:docname="ping_pong_v0.7.0_dark.svg"
+   inkscape:version="1.0.1 (3bc2e813f5, 2020-09-07)">
+  <metadata
+     id="metadata1173">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="3840"
+     inkscape:window-height="2081"
+     id="namedview1171"
+     showgrid="false"
+     inkscape:zoom="0.95562599"
+     inkscape:cx="631"
+     inkscape:cy="411"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1169" />
+  <defs
+     id="defs11">
+    <marker
+       id="sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6"
+       viewBox="0 0 20 20"
+       refX="11"
+       refY="10"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto">
+      <path
+         d="M 1 5 L 11 10 L 1 15 Z"
+         style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke-linecap: round; stroke-dasharray: 10000, 1; stroke: rgb(34, 36, 42);"
+         id="path2" />
+    </marker>
+    <marker
+       id="messageflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6"
+       viewBox="0 0 20 20"
+       refX="8.5"
+       refY="5"
+       markerWidth="20"
+       markerHeight="20"
+       orient="auto">
+      <path
+         d="m 1 5 l 0 -3 l 7 3 l -7 3 z"
+         style="fill: white; stroke-width: 1px; stroke-linecap: butt; stroke-dasharray: 10000, 1; stroke: rgb(34, 36, 42);"
+         id="path5" />
+    </marker>
+    <marker
+       id="messageflow-start-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6"
+       viewBox="0 0 20 20"
+       refX="6"
+       refY="6"
+       markerWidth="20"
+       markerHeight="20"
+       orient="auto">
+      <circle
+         cx="6"
+         cy="6"
+         r="3.5"
+         style="fill: white; stroke-width: 1px; stroke-linecap: round; stroke-dasharray: 10000, 1; stroke: rgb(34, 36, 42);"
+         id="circle8" />
+    </marker>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2020">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2016" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2018" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2026">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2022" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2024" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2032">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2028" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2030" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2038">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2034" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2036" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2044">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2040" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2042" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2050">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2046" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2048" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2056">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2052" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2054" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2062">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2058" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2060" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2068">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2064" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2066" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2074">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2070" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2072" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2080">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2076" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2078" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2086">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2082" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2084" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2092">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2088" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2090" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2098">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2094" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2096" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2104">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2100" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2102" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2110">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2106" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2108" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2116">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2112" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2114" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2122">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2118" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2120" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2128">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2124" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2126" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Invert"
+       id="filter2134">
+      <feColorMatrix
+         type="hueRotate"
+         values="180"
+         result="color1"
+         id="feColorMatrix2130" />
+      <feColorMatrix
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 -0.21 -0.72 -0.07 1.7994 0 "
+         result="color2"
+         id="feColorMatrix2132" />
+    </filter>
+  </defs>
+  <g
+     class="djs-group"
+     id="g405"
+     style="filter:url(#filter2134)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="Participant_0glxlkh"
+       style="display: block;"
+       transform="matrix(1 0 0 1 160 80)"
+       id="g31">
+      <g
+         class="djs-visual"
+         id="g21">
+        <rect
+           x="0"
+           y="0"
+           width="1250"
+           height="360"
+           rx="0"
+           ry="0"
+           style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+           id="rect13" />
+        <polyline
+           points="30,0 30,360 "
+           style="fill: none; stroke: rgb(34, 36, 42); stroke-width: 2px;"
+           id="polyline15" />
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+           transform="matrix(-1.83697e-16 -1 1 -1.83697e-16 0 360)"
+           id="text19"><tspan
+             x="139.310546875"
+             y="18.6"
+             id="tspan17">Ping Auto-Start</tspan></text>
+      </g>
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="1262"
+         height="372"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect23" />
+      <rect
+         class="djs-hit djs-hit-no-move"
+         x="0"
+         y="0"
+         width="1250"
+         height="360"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect25" />
+      <rect
+         class="djs-hit djs-hit-click-stroke"
+         x="0"
+         y="0"
+         width="1250"
+         height="360"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect27" />
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="30"
+         height="360"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect29" />
+    </g>
+    <g
+       class="djs-children"
+       id="g403">
+      <g
+         class="djs-group"
+         id="g43">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_1h835ja"
+           style="display: block;"
+           id="g41">
+          <g
+             class="djs-visual"
+             id="g35">
+            <path
+               d="m  795,203L852,203 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path33" />
+          </g>
+          <polyline
+             points="795,203 852,203 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline37" />
+          <rect
+             x="789"
+             y="197"
+             rx="3"
+             width="69"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect39" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g55">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_1ltiore"
+           style="display: block;"
+           id="g53">
+          <g
+             class="djs-visual"
+             id="g47">
+            <path
+               d="m  652,296L570,296 L570,228 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path45" />
+          </g>
+          <polyline
+             points="652,296 570,296 570,228 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline49" />
+          <rect
+             x="564"
+             y="222"
+             rx="3"
+             width="94"
+             height="80"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect51" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g67">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_096pj3d"
+           style="display: block;"
+           id="g65">
+          <g
+             class="djs-visual"
+             id="g59">
+            <path
+               d="m  652,376L570,376 L570,228 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path57" />
+          </g>
+          <polyline
+             points="652,376 570,376 570,228 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline61" />
+          <rect
+             x="564"
+             y="222"
+             rx="3"
+             width="94"
+             height="160"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect63" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g79">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_15y3sqm"
+           style="display: block;"
+           id="g77">
+          <g
+             class="djs-visual"
+             id="g71">
+            <path
+               d="m  490,203L545,203 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path69" />
+          </g>
+          <polyline
+             points="490,203 545,203 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline73" />
+          <rect
+             x="484"
+             y="197"
+             rx="3"
+             width="67"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect75" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g91">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_0g1txh0"
+           style="display: block;"
+           id="g89">
+          <g
+             class="djs-visual"
+             id="g83">
+            <path
+               d="m  570,178L570,120 L770,120 L770,178 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path81" />
+          </g>
+          <polyline
+             points="570,178 570,120 770,120 770,178 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline85" />
+          <rect
+             x="564"
+             y="114"
+             rx="3"
+             width="212"
+             height="70"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect87" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g103">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_0jy9ipp"
+           style="display: block;"
+           id="g101">
+          <g
+             class="djs-visual"
+             id="g95">
+            <path
+               d="m  595,203L652,203 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path93" />
+          </g>
+          <polyline
+             points="595,203 652,203 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline97" />
+          <rect
+             x="589"
+             y="197"
+             rx="3"
+             width="69"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect99" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g115">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_1m61xqv"
+           style="display: block;"
+           id="g113">
+          <g
+             class="djs-visual"
+             id="g107">
+            <path
+               d="m  248,203L302,203 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path105" />
+          </g>
+          <polyline
+             points="248,203 302,203 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline109" />
+          <rect
+             x="242"
+             y="197"
+             rx="3"
+             width="66"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect111" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g127">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_18lkrxy"
+           style="display: block;"
+           id="g125">
+          <g
+             class="djs-visual"
+             id="g119">
+            <path
+               d="m  745,296L688,296 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path117" />
+          </g>
+          <polyline
+             points="745,296 688,296 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline121" />
+          <rect
+             x="682"
+             y="290"
+             rx="3"
+             width="69"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect123" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g139">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_1yj8623"
+           style="display: block;"
+           id="g137">
+          <g
+             class="djs-visual"
+             id="g131">
+            <path
+               d="m  688,203L745,203 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path129" />
+          </g>
+          <polyline
+             points="688,203 745,203 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline133" />
+          <rect
+             x="682"
+             y="197"
+             rx="3"
+             width="69"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect135" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g151">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_19zyiou"
+           style="display: block;"
+           id="g149">
+          <g
+             class="djs-visual"
+             id="g143">
+            <path
+               d="m  770,228L770,271 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path141" />
+          </g>
+          <polyline
+             points="770,228 770,271 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline145" />
+          <rect
+             x="764"
+             y="222"
+             rx="3"
+             width="12"
+             height="55"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect147" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g163">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_0y7niuq"
+           style="display: block;"
+           id="g161">
+          <g
+             class="djs-visual"
+             id="g155">
+            <path
+               d="m  248,376L302,376 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path153" />
+          </g>
+          <polyline
+             points="248,376 302,376 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline157" />
+          <rect
+             x="242"
+             y="370"
+             rx="3"
+             width="66"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect159" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g175">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_09o8bb5"
+           style="display: block;"
+           id="g173">
+          <g
+             class="djs-visual"
+             id="g167">
+            <path
+               d="m  338,203L390,203 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path165" />
+          </g>
+          <polyline
+             points="338,203 390,203 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline169" />
+          <rect
+             x="332"
+             y="197"
+             rx="3"
+             width="64"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect171" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g187">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_10ocr9f"
+           style="display: block;"
+           id="g185">
+          <g
+             class="djs-visual"
+             id="g179">
+            <path
+               d="m  770,321L770,376 L688,376 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path177" />
+          </g>
+          <polyline
+             points="770,321 770,376 688,376 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline181" />
+          <rect
+             x="682"
+             y="315"
+             rx="3"
+             width="94"
+             height="67"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect183" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g199">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_1ukqals"
+           style="display: block;"
+           transform="matrix(1 0 0 1 852 185)"
+           id="g197">
+          <g
+             class="djs-visual"
+             id="g191">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;"
+               id="circle189" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect193" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect195" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g213">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Gateway_1xqxerc"
+           style="display: block;"
+           transform="matrix(1 0 0 1 545 178)"
+           id="g211">
+          <g
+             class="djs-visual"
+             id="g205">
+            <polygon
+               points="25,0 50,25 25,50 0,25"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="polygon201" />
+            <path
+               d="m 16,15 7.42857142857143,9.714285714285715 -7.42857142857143,9.714285714285715 3.428571428571429,0 5.714285714285715,-7.464228571428572 5.714285714285715,7.464228571428572 3.428571428571429,0 -7.42857142857143,-9.714285714285715 7.42857142857143,-9.714285714285715 -3.428571428571429,0 -5.714285714285715,7.464228571428572 -5.714285714285715,-7.464228571428572 -3.428571428571429,0 z"
+               style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path203" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="50"
+             height="50"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect207" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="62"
+             height="62"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect209" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g227">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="AutostartPingStartMessageStartEvent"
+           style="display: block;"
+           transform="matrix(1 0 0 1 212 185)"
+           id="g225">
+          <g
+             class="djs-visual"
+             id="g219">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="circle215" />
+            <path
+               d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path217" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect221" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect223" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g241">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Gateway_0sx5e0s"
+           style="display: block;"
+           transform="matrix(1 0 0 1 745 178)"
+           id="g239">
+          <g
+             class="djs-visual"
+             id="g233">
+            <polygon
+               points="25,0 50,25 25,50 0,25"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="polygon229" />
+            <path
+               d="m 16,15 7.42857142857143,9.714285714285715 -7.42857142857143,9.714285714285715 3.428571428571429,0 5.714285714285715,-7.464228571428572 5.714285714285715,7.464228571428572 3.428571428571429,0 -7.42857142857143,-9.714285714285715 7.42857142857143,-9.714285714285715 -3.428571428571429,0 -5.714285714285715,7.464228571428572 -5.714285714285715,-7.464228571428572 -3.428571428571429,0 z"
+               style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path231" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="50"
+             height="50"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect235" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="62"
+             height="62"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect237" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g257">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="startPing"
+           style="display: block;"
+           transform="matrix(1 0 0 1 652 185)"
+           id="g255">
+          <g
+             class="djs-visual"
+             id="g249">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; fill-opacity: 0.95;"
+               id="circle243" />
+            <circle
+               cx="18"
+               cy="18"
+               r="15"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle245" />
+            <path
+               d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4"
+               style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke: white;"
+               id="path247" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect251" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect253" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g273">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_0ougty7"
+           style="display: block;"
+           transform="matrix(1 0 0 1 302 185)"
+           id="g271">
+          <g
+             class="djs-visual"
+             id="g265">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; fill-opacity: 0.95;"
+               id="circle259" />
+            <circle
+               cx="18"
+               cy="18"
+               r="15"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle261" />
+            <path
+               d="M 18,7.2 l 9,16.2 l -18,0 Z"
+               style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path263" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect267" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect269" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g297">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Activity_1jgc3di"
+           style="display: block;"
+           transform="matrix(1 0 0 1 390 163)"
+           id="g295">
+          <g
+             class="djs-visual"
+             id="g289">
+            <rect
+               x="0"
+               y="0"
+               width="100"
+               height="80"
+               rx="10"
+               ry="10"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="rect275" />
+            <text
+               lineHeight="1.2"
+               class="djs-label"
+               style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+               id="text281"><tspan
+                 x="11.081249237060547"
+                 y="36.4"
+                 id="tspan277">Set Target and </tspan><tspan
+                 x="8.248435974121094"
+                 y="50.8"
+                 id="tspan279">configure Timer</tspan></text>
+            <path
+               d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path283" />
+            <path
+               d="m 17.2,18 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 0px; stroke: rgb(34, 36, 42);"
+               id="path285" />
+            <path
+               d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path287" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="100"
+             height="80"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect291" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="112"
+             height="92"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect293" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g339">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_0eqigaq"
+           style="display: block;"
+           transform="matrix(1 0 0 1 652 278)"
+           id="g337">
+          <g
+             class="djs-visual"
+             id="g331">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; fill-opacity: 0.95;"
+               id="circle299" />
+            <circle
+               cx="18"
+               cy="18"
+               r="15"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle301" />
+            <circle
+               cx="18"
+               cy="18"
+               r="11"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white;"
+               id="circle303" />
+            <path
+               d="M 18,18 l 2.25,-7.5 m -2.25,7.5 l 5.25,1.5 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path305" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(0,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path307" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(30,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path309" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(60,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path311" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(90,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path313" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(120,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path315" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(150,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path317" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(180,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path319" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(210,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path321" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(240,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path323" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(270,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path325" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(300,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path327" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(330,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path329" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect333" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect335" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g353">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="AutostartPingStopMessageStartEvent"
+           style="display: block;"
+           transform="matrix(1 0 0 1 212 358)"
+           id="g351">
+          <g
+             class="djs-visual"
+             id="g345">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="circle341" />
+            <path
+               d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path343" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect347" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect349" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g367">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_0l02l31"
+           style="display: block;"
+           transform="matrix(1 0 0 1 302 358)"
+           id="g365">
+          <g
+             class="djs-visual"
+             id="g359">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;"
+               id="circle355" />
+            <path
+               d="M 18,7.2 l 9,16.2 l -18,0 Z"
+               style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path357" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect361" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect363" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g383">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_1mo4srw"
+           style="display: block;"
+           transform="matrix(1 0 0 1 652 358)"
+           id="g381">
+          <g
+             class="djs-visual"
+             id="g375">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; fill-opacity: 0.95;"
+               id="circle369" />
+            <circle
+               cx="18"
+               cy="18"
+               r="15"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle371" />
+            <path
+               d="M 18,7.2 l 9,16.2 l -18,0 Z"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path373" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect377" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect379" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g401">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Gateway_1ndxuiu"
+           style="display: block;"
+           transform="matrix(1 0 0 1 745 271)"
+           id="g399">
+          <g
+             class="djs-visual"
+             id="g393">
+            <polygon
+               points="25,0 50,25 25,50 0,25"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="polygon385" />
+            <circle
+               cx="25"
+               cy="25"
+               r="15"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle387" />
+            <circle
+               cx="25"
+               cy="25"
+               r="12"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle389" />
+            <path
+               d="m 18,22 7.363636363636364,-4.909090909090909 7.363636363636364,4.909090909090909 -2.4545454545454546,9.818181818181818 -9.818181818181818,0 z"
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42);"
+               id="path391" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="50"
+             height="50"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect395" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="62"
+             height="62"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect397" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g421"
+     style="filter:url(#filter2128)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_29"
+       style="display: block;"
+       transform="matrix(1 0 0 1 211 228)"
+       id="g419">
+      <g
+         class="djs-visual"
+         id="g413">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text411"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan407">start ping </tspan><tspan
+             x="0.8911628723144531"
+             y="23.099999999999998"
+             id="tspan409">autostart</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="46"
+         height="27"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect415" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="58"
+         height="39"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect417" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g435"
+     style="filter:url(#filter2122)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_24"
+       style="display: block;"
+       transform="matrix(1 0 0 1 799 185)"
+       id="g433">
+      <g
+         class="djs-visual"
+         id="g427">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text425"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan423">stop</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="22"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect429" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="34"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect431" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g449"
+     style="filter:url(#filter2116)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_28"
+       style="display: block;"
+       transform="matrix(1 0 0 1 599 185)"
+       id="g447">
+      <g
+         class="djs-visual"
+         id="g441">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text439"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan437">continue</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="42"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect443" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="54"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect445" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g465"
+     style="filter:url(#filter2110)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_35"
+       style="display: block;"
+       transform="matrix(1 0 0 1 289 228)"
+       id="g463">
+      <g
+         class="djs-visual"
+         id="g457">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text455"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan451">stop existing </tspan><tspan
+             x="7.428075790405273"
+             y="23.099999999999998"
+             id="tspan453">instances</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="62"
+         height="27"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect459" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="74"
+         height="39"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect461" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g817"
+     style="filter:url(#filter2104)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="Participant_0ds88f7"
+       style="display: block;"
+       transform="matrix(1 0 0 1 160 480)"
+       id="g485">
+      <g
+         class="djs-visual"
+         id="g475">
+        <rect
+           x="0"
+           y="0"
+           width="1250"
+           height="180"
+           rx="0"
+           ry="0"
+           style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+           id="rect467" />
+        <polyline
+           points="30,0 30,180 "
+           style="fill: none; stroke: rgb(34, 36, 42); stroke-width: 2px;"
+           id="polyline469" />
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+           transform="matrix(-1.83697e-16 -1 1 -1.83697e-16 0 180)"
+           id="text473"><tspan
+             x="77.98750019073486"
+             y="18.6"
+             id="tspan471">Ping</tspan></text>
+      </g>
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="1262"
+         height="192"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect477" />
+      <rect
+         class="djs-hit djs-hit-no-move"
+         x="0"
+         y="0"
+         width="1250"
+         height="180"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect479" />
+      <rect
+         class="djs-hit djs-hit-click-stroke"
+         x="0"
+         y="0"
+         width="1250"
+         height="180"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect481" />
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="30"
+         height="180"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect483" />
+    </g>
+    <g
+       class="djs-children"
+       id="g815">
+      <g
+         class="djs-group"
+         id="g497">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="SequenceFlow_0k1j79c"
+           style="display: block;"
+           id="g495">
+          <g
+             class="djs-visual"
+             id="g489">
+            <path
+               d="m  248,560L300,560 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path487" />
+          </g>
+          <polyline
+             points="248,560 300,560 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline491" />
+          <rect
+             x="242"
+             y="554"
+             rx="3"
+             width="64"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect493" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g509">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="SequenceFlow_05ia6lz"
+           style="display: block;"
+           id="g507">
+          <g
+             class="djs-visual"
+             id="g501">
+            <path
+               d="m  400,560L470,560 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path499" />
+          </g>
+          <polyline
+             points="400,560 470,560 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline503" />
+          <rect
+             x="394"
+             y="554"
+             rx="3"
+             width="82"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect505" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g521">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="SequenceFlow_1vng5zz"
+           style="display: block;"
+           id="g519">
+          <g
+             class="djs-visual"
+             id="g513">
+            <path
+               d="m  570,560L640,560 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path511" />
+          </g>
+          <polyline
+             points="570,560 640,560 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline515" />
+          <rect
+             x="564"
+             y="554"
+             rx="3"
+             width="82"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect517" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g533">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="SequenceFlow_10d3jfk"
+           style="display: block;"
+           id="g531">
+          <g
+             class="djs-visual"
+             id="g525">
+            <path
+               d="m  1134,560L1194,560 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path523" />
+          </g>
+          <polyline
+             points="1134,560 1194,560 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline527" />
+          <rect
+             x="1128"
+             y="554"
+             rx="3"
+             width="72"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect529" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g545">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_0d1hhpd"
+           style="display: block;"
+           id="g543">
+          <g
+             class="djs-visual"
+             id="g537">
+            <path
+               d="m  1294,560L1346,560 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path535" />
+          </g>
+          <polyline
+             points="1294,560 1346,560 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline539" />
+          <rect
+             x="1288"
+             y="554"
+             rx="3"
+             width="64"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect541" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g557">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_1mpgmm5"
+           style="display: block;"
+           id="g555">
+          <g
+             class="djs-visual"
+             id="g549">
+            <path
+               d="m  1152,620L1244,620 L1244,600 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path547" />
+          </g>
+          <polyline
+             points="1152,620 1244,620 1244,600 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline551" />
+          <rect
+             x="1146"
+             y="594"
+             rx="3"
+             width="104"
+             height="32"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect553" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g571">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="StartEvent_1"
+           style="display: block;"
+           transform="matrix(1 0 0 1 212 542)"
+           id="g569">
+          <g
+             class="djs-visual"
+             id="g563">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="circle559" />
+            <path
+               d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path561" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect565" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect567" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g593">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="selectTargets"
+           style="display: block;"
+           transform="matrix(1 0 0 1 300 520)"
+           id="g591">
+          <g
+             class="djs-visual"
+             id="g585">
+            <rect
+               x="0"
+               y="0"
+               width="100"
+               height="80"
+               rx="10"
+               ry="10"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="rect573" />
+            <text
+               lineHeight="1.2"
+               class="djs-label"
+               style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+               id="text577"><tspan
+                 x="14.450389862060547"
+                 y="43.599999999999994"
+                 id="tspan575">selectTargets</tspan></text>
+            <path
+               d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path579" />
+            <path
+               d="m 17.2,18 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 0px; stroke: rgb(34, 36, 42);"
+               id="path581" />
+            <path
+               d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path583" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="100"
+             height="80"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect587" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="112"
+             height="92"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect589" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g613">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="sendPing"
+           style="display: block;"
+           transform="matrix(1 0 0 1 470 520)"
+           id="g611">
+          <g
+             class="djs-visual"
+             id="g605">
+            <rect
+               x="0"
+               y="0"
+               width="100"
+               height="80"
+               rx="10"
+               ry="10"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="rect595" />
+            <text
+               lineHeight="1.2"
+               class="djs-label"
+               style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+               id="text599"><tspan
+                 x="24.975000381469727"
+                 y="43.599999999999994"
+                 id="tspan597">sendPing</tspan></text>
+            <path
+               d="m44,60 m 3,2 l 0,10 m 3,-10 l 0,10 m 3,-10 l 0,10"
+               data-marker="parallel"
+               style="fill: white; stroke-width: 2px; stroke: rgb(34, 36, 42);"
+               id="path601" />
+            <path
+               d="m 5.984999999999999,4.997999999999999 l 0,14 l 21,0 l 0,-14 z l 10.5,6 l 10.5,-6"
+               style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke: white;"
+               id="path603" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="100"
+             height="80"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect607" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="112"
+             height="92"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect609" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g625">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="EndEvent_1rdxonv"
+           style="display: block;"
+           transform="matrix(1 0 0 1 1346 542)"
+           id="g623">
+          <g
+             class="djs-visual"
+             id="g617">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;"
+               id="circle615" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect619" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect621" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g647">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="logNoResponse"
+           style="display: block;"
+           transform="matrix(1 0 0 1 1194 520)"
+           id="g645">
+          <g
+             class="djs-visual"
+             id="g639">
+            <rect
+               x="0"
+               y="0"
+               width="100"
+               height="80"
+               rx="10"
+               ry="10"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="rect627" />
+            <text
+               lineHeight="1.2"
+               class="djs-label"
+               style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+               id="text631"><tspan
+                 x="7.042575836181641"
+                 y="43.599999999999994"
+                 id="tspan629">logNoResponse</tspan></text>
+            <path
+               d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path633" />
+            <path
+               d="m 17.2,18 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 0px; stroke: rgb(34, 36, 42);"
+               id="path635" />
+            <path
+               d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path637" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="100"
+             height="80"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect641" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="112"
+             height="92"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect643" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g771">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="SubProcess_0szmntn"
+           style="display: block;"
+           transform="matrix(1 0 0 1 640 500)"
+           id="g667">
+          <g
+             class="djs-visual"
+             id="g657">
+            <rect
+               x="0"
+               y="0"
+               width="494"
+               height="120"
+               rx="10"
+               ry="10"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="rect649" />
+            <text
+               lineHeight="1.2"
+               class="djs-label"
+               style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+               id="text653"><tspan
+                 x="247"
+                 y="15.799999999999999"
+                 id="tspan651" /></text>
+            <path
+               d="m241,100 m 3,2 l 0,10 m 3,-10 l 0,10 m 3,-10 l 0,10"
+               data-marker="parallel"
+               style="fill: white; stroke-width: 2px; stroke: rgb(34, 36, 42);"
+               id="path655" />
+          </g>
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="506"
+             height="132"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect659" />
+          <rect
+             class="djs-hit djs-hit-no-move"
+             x="0"
+             y="0"
+             width="494"
+             height="120"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect661" />
+          <rect
+             class="djs-hit djs-hit-click-stroke"
+             x="0"
+             y="0"
+             width="494"
+             height="120"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect663" />
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="494"
+             height="30"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect665" />
+        </g>
+        <g
+           class="djs-children"
+           id="g769">
+          <g
+             class="djs-group"
+             id="g679">
+            <g
+               class="djs-element djs-connection"
+               data-element-id="Flow_0brn8vt"
+               style="display: block;"
+               id="g677">
+              <g
+                 class="djs-visual"
+                 id="g671">
+                <path
+                   d="m  1014,560L1066,560 "
+                   style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+                   id="path669" />
+              </g>
+              <polyline
+                 points="1014,560 1066,560 "
+                 class="djs-hit djs-hit-stroke"
+                 style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+                 id="polyline673" />
+              <rect
+                 x="1008"
+                 y="554"
+                 rx="3"
+                 width="64"
+                 height="12"
+                 class="djs-outline"
+                 style="fill: none;"
+                 id="rect675" />
+            </g>
+          </g>
+          <g
+             class="djs-group"
+             id="g691">
+            <g
+               class="djs-element djs-connection"
+               data-element-id="SequenceFlow_0r89tc0"
+               style="display: block;"
+               id="g689">
+              <g
+                 class="djs-visual"
+                 id="g683">
+                <path
+                   d="m  842,560L914,560 "
+                   style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+                   id="path681" />
+              </g>
+              <polyline
+                 points="842,560 914,560 "
+                 class="djs-hit djs-hit-stroke"
+                 style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+                 id="polyline685" />
+              <rect
+                 x="836"
+                 y="554"
+                 rx="3"
+                 width="84"
+                 height="12"
+                 class="djs-outline"
+                 style="fill: none;"
+                 id="rect687" />
+            </g>
+          </g>
+          <g
+             class="djs-group"
+             id="g703">
+            <g
+               class="djs-element djs-connection"
+               data-element-id="SequenceFlow_1jv4kfm"
+               style="display: block;"
+               id="g701">
+              <g
+                 class="djs-visual"
+                 id="g695">
+                <path
+                   d="m  696,560L742,560 "
+                   style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+                   id="path693" />
+              </g>
+              <polyline
+                 points="696,560 742,560 "
+                 class="djs-hit djs-hit-stroke"
+                 style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+                 id="polyline697" />
+              <rect
+                 x="690"
+                 y="554"
+                 rx="3"
+                 width="58"
+                 height="12"
+                 class="djs-outline"
+                 style="fill: none;"
+                 id="rect699" />
+            </g>
+          </g>
+          <g
+             class="djs-group"
+             id="g715">
+            <g
+               class="djs-element djs-shape"
+               data-element-id="StartEvent_18et3pb"
+               style="display: block;"
+               transform="matrix(1 0 0 1 660 542)"
+               id="g713">
+              <g
+                 class="djs-visual"
+                 id="g707">
+                <circle
+                   cx="18"
+                   cy="18"
+                   r="18"
+                   style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+                   id="circle705" />
+              </g>
+              <rect
+                 class="djs-hit djs-hit-all"
+                 x="0"
+                 y="0"
+                 width="36"
+                 height="36"
+                 style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+                 id="rect709" />
+              <rect
+                 x="-6"
+                 y="-6"
+                 rx="3"
+                 width="48"
+                 height="48"
+                 class="djs-outline"
+                 style="fill: none;"
+                 id="rect711" />
+            </g>
+          </g>
+          <g
+             class="djs-group"
+             id="g727">
+            <g
+               class="djs-element djs-shape"
+               data-element-id="EndEvent_1yf8pjt"
+               style="display: block;"
+               transform="matrix(1 0 0 1 1066 542)"
+               id="g725">
+              <g
+                 class="djs-visual"
+                 id="g719">
+                <circle
+                   cx="18"
+                   cy="18"
+                   r="18"
+                   style="stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;"
+                   id="circle717" />
+              </g>
+              <rect
+                 class="djs-hit djs-hit-all"
+                 x="0"
+                 y="0"
+                 width="36"
+                 height="36"
+                 style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+                 id="rect721" />
+              <rect
+                 x="-6"
+                 y="-6"
+                 rx="3"
+                 width="48"
+                 height="48"
+                 class="djs-outline"
+                 style="fill: none;"
+                 id="rect723" />
+            </g>
+          </g>
+          <g
+             class="djs-group"
+             id="g745">
+            <g
+               class="djs-element djs-shape"
+               data-element-id="receivePong"
+               style="display: block;"
+               transform="matrix(1 0 0 1 742 520)"
+               id="g743">
+              <g
+                 class="djs-visual"
+                 id="g737">
+                <rect
+                   x="0"
+                   y="0"
+                   width="100"
+                   height="80"
+                   rx="10"
+                   ry="10"
+                   style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+                   id="rect729" />
+                <text
+                   lineHeight="1.2"
+                   class="djs-label"
+                   style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+                   id="text733"><tspan
+                     x="16.643749237060547"
+                     y="43.599999999999994"
+                     id="tspan731">receivePong</tspan></text>
+                <path
+                   d="m 6.3,5.6000000000000005 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4"
+                   style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+                   id="path735" />
+              </g>
+              <rect
+                 class="djs-hit djs-hit-all"
+                 x="0"
+                 y="0"
+                 width="100"
+                 height="80"
+                 style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+                 id="rect739" />
+              <rect
+                 x="-6"
+                 y="-6"
+                 rx="3"
+                 width="112"
+                 height="92"
+                 class="djs-outline"
+                 style="fill: none;"
+                 id="rect741" />
+            </g>
+          </g>
+          <g
+             class="djs-group"
+             id="g767">
+            <g
+               class="djs-element djs-shape"
+               data-element-id="logPong"
+               style="display: block;"
+               transform="matrix(1 0 0 1 914 520)"
+               id="g765">
+              <g
+                 class="djs-visual"
+                 id="g759">
+                <rect
+                   x="0"
+                   y="0"
+                   width="100"
+                   height="80"
+                   rx="10"
+                   ry="10"
+                   style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+                   id="rect747" />
+                <text
+                   lineHeight="1.2"
+                   class="djs-label"
+                   style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+                   id="text751"><tspan
+                     x="27.975000381469727"
+                     y="43.599999999999994"
+                     id="tspan749">logPong</tspan></text>
+                <path
+                   d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+                   style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+                   id="path753" />
+                <path
+                   d="m 17.2,18 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+                   style="fill: white; stroke-width: 0px; stroke: rgb(34, 36, 42);"
+                   id="path755" />
+                <path
+                   d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+                   style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+                   id="path757" />
+              </g>
+              <rect
+                 class="djs-hit djs-hit-all"
+                 x="0"
+                 y="0"
+                 width="100"
+                 height="80"
+                 style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+                 id="rect761" />
+              <rect
+                 x="-6"
+                 y="-6"
+                 rx="3"
+                 width="112"
+                 height="92"
+                 class="djs-outline"
+                 style="fill: none;"
+                 id="rect763" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g813">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="BoundaryEvent_0s1l6j2"
+           style="display: block;"
+           transform="matrix(1 0 0 1 1116 602)"
+           id="g811">
+          <g
+             class="djs-visual"
+             id="g805">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; fill-opacity: 1;"
+               id="circle773" />
+            <circle
+               cx="18"
+               cy="18"
+               r="15"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle775" />
+            <circle
+               cx="18"
+               cy="18"
+               r="11"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white;"
+               id="circle777" />
+            <path
+               d="M 18,18 l 2.25,-7.5 m -2.25,7.5 l 5.25,1.5 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path779" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(0,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path781" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(30,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path783" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(60,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path785" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(90,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path787" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(120,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path789" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(150,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path791" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(180,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path793" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(210,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path795" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(240,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path797" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(270,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path799" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(300,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path801" />
+            <path
+               d="M 18,18 m 0,7.5 l -0,2.25 "
+               transform="rotate(330,18,18)"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42); stroke-linecap: square;"
+               id="path803" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect807" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect809" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g989"
+     style="filter:url(#filter2098)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="Participant_0wqe8ow"
+       style="display: block;"
+       transform="matrix(1 0 0 1 160 700)"
+       id="g837">
+      <g
+         class="djs-visual"
+         id="g827">
+        <rect
+           x="0"
+           y="0"
+           width="1250"
+           height="190"
+           rx="0"
+           ry="0"
+           style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+           id="rect819" />
+        <polyline
+           points="30,0 30,190 "
+           style="fill: none; stroke: rgb(34, 36, 42); stroke-width: 2px;"
+           id="polyline821" />
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+           transform="matrix(-1.83697e-16 -1 1 -1.83697e-16 0 190)"
+           id="text825"><tspan
+             x="80.98124980926514"
+             y="18.6"
+             id="tspan823">Pong</tspan></text>
+      </g>
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="1262"
+         height="202"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect829" />
+      <rect
+         class="djs-hit djs-hit-no-move"
+         x="0"
+         y="0"
+         width="1250"
+         height="190"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect831" />
+      <rect
+         class="djs-hit djs-hit-click-stroke"
+         x="0"
+         y="0"
+         width="1250"
+         height="190"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect833" />
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="30"
+         height="190"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect835" />
+    </g>
+    <g
+       class="djs-children"
+       id="g987">
+      <g
+         class="djs-group"
+         id="g849">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="SequenceFlow_07w11cw"
+           style="display: block;"
+           id="g847">
+          <g
+             class="djs-visual"
+             id="g841">
+            <path
+               d="m  248,760L301,760 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path839" />
+          </g>
+          <polyline
+             points="248,760 301,760 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline843" />
+          <rect
+             x="242"
+             y="754"
+             rx="3"
+             width="65"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect845" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g861">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="SequenceFlow_1ism9wt"
+           style="display: block;"
+           id="g859">
+          <g
+             class="djs-visual"
+             id="g853">
+            <path
+               d="m  567,760L619,760 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path851" />
+          </g>
+          <polyline
+             points="567,760 619,760 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline855" />
+          <rect
+             x="561"
+             y="754"
+             rx="3"
+             width="64"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect857" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g873">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="SequenceFlow_09i9zb8"
+           style="display: block;"
+           id="g871">
+          <g
+             class="djs-visual"
+             id="g865">
+            <path
+               d="m  401,760L467,760 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path863" />
+          </g>
+          <polyline
+             points="401,760 467,760 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline867" />
+          <rect
+             x="395"
+             y="754"
+             rx="3"
+             width="78"
+             height="12"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect869" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g885">
+        <g
+           class="djs-element djs-connection"
+           data-element-id="Flow_0yr2pmf"
+           style="display: block;"
+           id="g883">
+          <g
+             class="djs-visual"
+             id="g877">
+            <path
+               d="m  567,818L567,850 L619,850 "
+               style="fill: none; stroke-width: 2px; stroke: rgb(34, 36, 42); stroke-linejoin: round; marker-end: url('#sequenceflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6');"
+               id="path875" />
+          </g>
+          <polyline
+             points="567,818 567,850 619,850 "
+             class="djs-hit djs-hit-stroke"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="polyline879" />
+          <rect
+             x="561"
+             y="812"
+             rx="3"
+             width="64"
+             height="44"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect881" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g899">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_01j0c33"
+           style="display: block;"
+           transform="matrix(1 0 0 1 212 742)"
+           id="g897">
+          <g
+             class="djs-visual"
+             id="g891">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="circle887" />
+            <path
+               d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path889" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect893" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect895" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g913">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="EndEvent_1ivxrjg"
+           style="display: block;"
+           transform="matrix(1 0 0 1 619 742)"
+           id="g911">
+          <g
+             class="djs-visual"
+             id="g905">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;"
+               id="circle901" />
+            <path
+               d="m 8.459999999999999,11.34 l 0,12.6 l 18.900000000000002,0 l 0,-12.6 z l 9.450000000000001,5.4 l 9.450000000000001,-5.4"
+               style="fill: rgb(34, 36, 42); stroke-width: 1px; stroke: white;"
+               id="path903" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect907" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect909" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g935">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="logPing"
+           style="display: block;"
+           transform="matrix(1 0 0 1 301 720)"
+           id="g933">
+          <g
+             class="djs-visual"
+             id="g927">
+            <rect
+               x="0"
+               y="0"
+               width="100"
+               height="80"
+               rx="10"
+               ry="10"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="rect915" />
+            <text
+               lineHeight="1.2"
+               class="djs-label"
+               style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+               id="text919"><tspan
+                 x="29.98124885559082"
+                 y="43.599999999999994"
+                 id="tspan917">logPing</tspan></text>
+            <path
+               d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path921" />
+            <path
+               d="m 17.2,18 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 0px; stroke: rgb(34, 36, 42);"
+               id="path923" />
+            <path
+               d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path925" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="100"
+             height="80"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect929" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="112"
+             height="92"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect931" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g957">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="selectTarget"
+           style="display: block;"
+           transform="matrix(1 0 0 1 467 720)"
+           id="g955">
+          <g
+             class="djs-visual"
+             id="g949">
+            <rect
+               x="0"
+               y="0"
+               width="100"
+               height="80"
+               rx="10"
+               ry="10"
+               style="stroke: rgb(34, 36, 42); stroke-width: 2px; fill: white; fill-opacity: 0.95;"
+               id="rect937" />
+            <text
+               lineHeight="1.2"
+               class="djs-label"
+               style="font-family: Arial, sans-serif; font-size: 12px; font-weight: normal; fill: rgb(34, 36, 42);"
+               id="text941"><tspan
+                 x="17.3173828125"
+                 y="43.599999999999994"
+                 id="tspan939">selectTarget</tspan></text>
+            <path
+               d="m 12,18 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path943" />
+            <path
+               d="m 17.2,18 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 0px; stroke: rgb(34, 36, 42);"
+               id="path945" />
+            <path
+               d="m 17,22 v -1.71335 c 0.352326,-0.0705 0.703932,-0.17838 1.047628,-0.32133 0.344416,-0.14465 0.665822,-0.32133 0.966377,-0.52145 l 1.19431,1.18005 1.567487,-1.57688 -1.195028,-1.18014 c 0.403376,-0.61394 0.683079,-1.29908 0.825447,-2.01824 l 1.622133,-0.01 v -2.2196 l -1.636514,0.01 c -0.07333,-0.35153 -0.178319,-0.70024 -0.323564,-1.04372 -0.145244,-0.34406 -0.321407,-0.6644 -0.522735,-0.96217 l 1.131035,-1.13631 -1.583305,-1.56293 -1.129598,1.13589 c -0.614052,-0.40108 -1.302883,-0.68093 -2.022633,-0.82247 l 0.0093,-1.61852 h -2.241173 l 0.0042,1.63124 c -0.353763,0.0736 -0.705369,0.17977 -1.049785,0.32371 -0.344415,0.14437 -0.665102,0.32092 -0.9635006,0.52046 l -1.1698628,-1.15823 -1.5667691,1.5792 1.1684265,1.15669 c -0.4026573,0.61283 -0.68308,1.29797 -0.8247287,2.01713 l -1.6588041,0.003 v 2.22174 l 1.6724648,-0.006 c 0.073327,0.35077 0.1797598,0.70243 0.3242851,1.04472 0.1452428,0.34448 0.3214064,0.6644 0.5227339,0.96066 l -1.1993431,1.19723 1.5840256,1.56011 1.1964668,-1.19348 c 0.6140517,0.40346 1.3028827,0.68232 2.0233517,0.82331 l 7.19e-4,1.69892 h 2.226848 z m 0.221462,-3.9957 c -1.788948,0.7502 -3.8576,-0.0928 -4.6097055,-1.87438 -0.7521065,-1.78321 0.090598,-3.84627 1.8802645,-4.59604 1.78823,-0.74936 3.856881,0.0929 4.608987,1.87437 0.752106,1.78165 -0.0906,3.84612 -1.879546,4.59605 z"
+               style="fill: white; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path947" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="100"
+             height="80"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect951" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="112"
+             height="92"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect953" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g969">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_05zzvx3"
+           style="display: block;"
+           transform="matrix(1 0 0 1 619 832)"
+           id="g967">
+          <g
+             class="djs-visual"
+             id="g961">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 4px; fill: white; fill-opacity: 0.95;"
+               id="circle959" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect963" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect965" />
+        </g>
+      </g>
+      <g
+         class="djs-group"
+         id="g985">
+        <g
+           class="djs-element djs-shape"
+           data-element-id="Event_1u9ooa5"
+           style="display: block;"
+           transform="matrix(1 0 0 1 549 782)"
+           id="g983">
+          <g
+             class="djs-visual"
+             id="g977">
+            <circle
+               cx="18"
+               cy="18"
+               r="18"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: white; fill-opacity: 1;"
+               id="circle971" />
+            <circle
+               cx="18"
+               cy="18"
+               r="15"
+               style="stroke: rgb(34, 36, 42); stroke-width: 1px; fill: none;"
+               id="circle973" />
+            <path
+               d="m 7.2,25.991999999999997 0.09350000000000001,-0.025300000000000003 7.3392,-9.610700000000001 7.667000000000001,8.9661 4.7003,-18.2204 -5.8707,11.6501 -7.299600000000001,-9.585400000000002 z"
+               style="fill: none; stroke-width: 1px; stroke: rgb(34, 36, 42);"
+               id="path975" />
+          </g>
+          <rect
+             class="djs-hit djs-hit-all"
+             x="0"
+             y="0"
+             width="36"
+             height="36"
+             style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+             id="rect979" />
+          <rect
+             x="-6"
+             y="-6"
+             rx="3"
+             width="48"
+             height="48"
+             class="djs-outline"
+             style="fill: none;"
+             id="rect981" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1001"
+     style="filter:url(#filter2092)">
+    <g
+       class="djs-element djs-connection"
+       data-element-id="Flow_05slxpi"
+       style="display: block;"
+       id="g999">
+      <g
+         class="djs-visual"
+         id="g993">
+        <path
+           d="m  476,599L440,630 L230,630 L230,742 "
+           style="fill: none; stroke-width: 1.5px; stroke: rgb(34, 36, 42); marker-end: url('#messageflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6'); marker-start: url('#messageflow-start-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6'); stroke-dasharray: 10, 12; stroke-linecap: round; stroke-linejoin: round;"
+           id="path991" />
+      </g>
+      <polyline
+         points="476,599 440,630 230,630 230,742 "
+         class="djs-hit djs-hit-stroke"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="polyline995" />
+      <rect
+         x="224"
+         y="593"
+         rx="3"
+         width="258"
+         height="155"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect997" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1013"
+     style="filter:url(#filter2086)">
+    <g
+       class="djs-element djs-connection"
+       data-element-id="Flow_09m92cw"
+       style="display: block;"
+       id="g1011">
+      <g
+         class="djs-visual"
+         id="g1005">
+        <path
+           d="m  655,760L790,760 L790,600 "
+           style="fill: none; stroke-width: 1.5px; stroke: rgb(34, 36, 42); marker-end: url('#messageflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6'); marker-start: url('#messageflow-start-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6'); stroke-dasharray: 10, 12; stroke-linecap: round; stroke-linejoin: round;"
+           id="path1003" />
+      </g>
+      <polyline
+         points="655,760 790,760 790,600 "
+         class="djs-hit djs-hit-stroke"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="polyline1007" />
+      <rect
+         x="649"
+         y="594"
+         rx="3"
+         width="147"
+         height="172"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1009" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1027"
+     style="filter:url(#filter2080)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_30"
+       style="display: block;"
+       transform="matrix(1 0 0 1 660 317)"
+       id="g1025">
+      <g
+         class="djs-visual"
+         id="g1019">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1017"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1015">wait</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="20"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1021" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="32"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1023" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1041"
+     style="filter:url(#filter2074)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_25"
+       style="display: block;"
+       transform="matrix(1 0 0 1 590 278)"
+       id="g1039">
+      <g
+         class="djs-visual"
+         id="g1033">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1031"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1029">continue</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="42"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1035" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="54"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1037" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1055"
+     style="filter:url(#filter2068)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_23"
+       style="display: block;"
+       transform="matrix(1 0 0 1 586 813)"
+       id="g1053">
+      <g
+         class="djs-visual"
+         id="g1047">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1045"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1043">target not allowed</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="87"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1049" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="99"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1051" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1071"
+     style="filter:url(#filter2062)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_33"
+       style="display: block;"
+       transform="matrix(1 0 0 1 208 401)"
+       id="g1069">
+      <g
+         class="djs-visual"
+         id="g1063">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1061"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1057">stop ping </tspan><tspan
+             x="0.5903816223144531"
+             y="23.099999999999998"
+             id="tspan1059">autostart</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="45"
+         height="27"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1065" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="57"
+         height="39"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1067" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1085"
+     style="filter:url(#filter2056)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_34"
+       style="display: block;"
+       transform="matrix(1 0 0 1 309 401)"
+       id="g1083">
+      <g
+         class="djs-visual"
+         id="g1077">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1075"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1073">stop</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="22"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1079" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="34"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1081" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1099"
+     style="filter:url(#filter2050)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_36"
+       style="display: block;"
+       transform="matrix(1 0 0 1 659 401)"
+       id="g1097">
+      <g
+         class="djs-visual"
+         id="g1091">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1089"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1087">stop</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="22"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1093" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="34"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1095" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1113"
+     style="filter:url(#filter2044)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_26"
+       style="display: block;"
+       transform="matrix(1 0 0 1 600 358)"
+       id="g1111">
+      <g
+         class="djs-visual"
+         id="g1105">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1103"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1101">stop</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="22"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1107" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="34"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1109" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1127"
+     style="filter:url(#filter2038)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_31"
+       style="display: block;"
+       transform="matrix(1 0 0 1 779 231)"
+       id="g1125">
+      <g
+         class="djs-visual"
+         id="g1119">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1117"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1115">continue</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="42"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1121" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="54"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1123" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1139"
+     style="filter:url(#filter2032)">
+    <g
+       class="djs-element djs-connection"
+       data-element-id="Flow_1kdvyse"
+       style="display: block;"
+       id="g1137">
+      <g
+         class="djs-visual"
+         id="g1131">
+        <path
+           d="m  683,215L720,250 L720,460 L230,460 L230,542 "
+           style="fill: none; stroke-width: 1.5px; stroke: rgb(34, 36, 42); marker-end: url('#messageflow-end-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6'); marker-start: url('#messageflow-start-white-hsl_225_10_15_-e56k6orgfb1ih6t8j9dz4dvb6'); stroke-dasharray: 10, 12; stroke-linecap: round; stroke-linejoin: round;"
+           id="path1129" />
+      </g>
+      <polyline
+         points="683,215 720,250 720,460 230,460 230,542 "
+         class="djs-hit djs-hit-stroke"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="polyline1133" />
+      <rect
+         x="224"
+         y="209"
+         rx="3"
+         width="502"
+         height="339"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1135" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1153"
+     style="filter:url(#filter2026)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_32"
+       style="display: block;"
+       transform="matrix(1 0 0 1 647 161)"
+       id="g1151">
+      <g
+         class="djs-visual"
+         id="g1145">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1143"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1141">start ping</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="46"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1147" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="58"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1149" />
+    </g>
+  </g>
+  <g
+     class="djs-group"
+     id="g1167"
+     style="filter:url(#filter2020)">
+    <g
+       class="djs-element djs-shape"
+       data-element-id="label_27"
+       style="display: block;"
+       transform="matrix(1 0 0 1 569 102)"
+       id="g1165">
+      <g
+         class="djs-visual"
+         id="g1159">
+        <text
+           lineHeight="1.2"
+           class="djs-label"
+           style="font-family: Arial, sans-serif; font-size: 11px; font-weight: normal; fill: rgb(34, 36, 42);"
+           id="text1157"><tspan
+             x="0"
+             y="9.899999999999999"
+             id="tspan1155">stop</tspan></text>
+      </g>
+      <rect
+         class="djs-hit djs-hit-all"
+         x="0"
+         y="0"
+         width="22"
+         height="14"
+         style="fill: none; stroke-opacity: 0; stroke: white; stroke-width: 15px;"
+         id="rect1161" />
+      <rect
+         x="-6"
+         y="-6"
+         rx="3"
+         width="34"
+         height="26"
+         class="djs-outline"
+         style="fill: none;"
+         id="rect1163" />
+    </g>
+  </g>
+</svg>
